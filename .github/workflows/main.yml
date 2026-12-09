@@ -24,7 +24,6 @@ jobs:
       - name: PNPM Setup
         uses: pnpm/action-setup@v4
         with:
-          version: 8.9.0
           run_install: false
 
       - name: Node Setup
@@ -34,7 +33,7 @@ jobs:
           cache: 'pnpm'
 
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --frozen-lockfile
 
       - name: Test & Lint
         run: pnpm -- turbo run test lint
