@@ -25,7 +25,7 @@ module.exports = {
         gray: colors.neutral,
       },
       fontFamily: {
-        sans: ['Articulat', ...defaultTheme.fontFamily.sans],
+        sans: ['Inter', ...defaultTheme.fontFamily.sans],
         display: ['Lexend', ...defaultTheme.fontFamily.sans],
       },
       fontSize: {
@@ -40,6 +40,7 @@ module.exports = {
       typography: (theme) => ({
         DEFAULT: {
           css: {
+            maxWidth: '41.5em',
             '*, code, strong, blockquote': {
               color: theme('colors.gray.200'),
             },
