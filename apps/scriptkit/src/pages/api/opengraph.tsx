@@ -6,15 +6,12 @@ export const config = {
   runtime: 'edge',
 }
 
-const articulatFont = fetch(
-  new URL(
-    '../../../public/a84a9075-f8c5-4f4e-9fcd-70937ed6f0d7.woff',
-    import.meta.url,
-  ),
+const interFont = fetch(
+  new URL('../../../public/fonts/Inter-Light.woff', import.meta.url),
 ).then((res) => res.arrayBuffer())
 
 export default async function handler(req: NextRequest) {
-  const articulatFontData = await articulatFont
+  const interFontData = await interFont
 
   try {
     const {searchParams} = new URL(req.url)
@@ -30,7 +27,7 @@ export default async function handler(req: NextRequest) {
     const type = hasType ? searchParams.get('type') : ''
     const defaultBackground =
       'https://totaltypescript.com/assets/landing/bg-divider-7.png'
-    const logo = 'https://scriptkit.com/assets/kit-icon-1.png'
+    const logo = new URL('/assets/kit-icon-1.png', req.url).href
 
     return new ImageResponse(
       (
@@ -44,11 +41,13 @@ export default async function handler(req: NextRequest) {
             width: 1200,
             height: 630,
             backgroundColor: '#000',
-            fontFamily: '"Articulat", sans-serif',
+            fontFamily: '"Inter", sans-serif',
           }}
         >
           <img
             src={logo}
+            width={136}
+            height={136}
             tw="absolute"
             style={{
               right: 100,
@@ -89,8 +88,8 @@ export default async function handler(req: NextRequest) {
         height: 630,
         fonts: [
           {
-            name: 'Articulat',
-            data: articulatFontData,
+            name: 'Inter',
+            data: interFontData,
             style: 'normal',
             weight: 300,
           },

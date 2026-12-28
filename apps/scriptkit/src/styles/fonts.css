@@ -5,19 +5,51 @@
   font-display: swap;
   src: url(/fonts/lexend.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Inter';
-  font-weight: 100 900;
-  font-display: block;
   font-style: normal;
-  font-named-instance: 'Regular';
+  font-weight: 100 400;
+  font-display: swap;
   src: url('/fonts/Inter-roman.var.woff2') format('woff2');
+  size-adjust: 92.7%;
+  ascent-override: 98.92%;
+  descent-override: 26.54%;
+  line-gap-override: 0%;
 }
+
 @font-face {
   font-family: 'Inter';
-  font-weight: 100 900;
-  font-display: block;
+  font-style: normal;
+  font-weight: 401 599;
+  font-display: swap;
+  src: url('/fonts/Inter-roman.var.woff2') format('woff2');
+  size-adjust: 94%;
+  ascent-override: 98.09%;
+  descent-override: 29.68%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600 900;
+  font-display: swap;
+  src: url('/fonts/Inter-roman.var.woff2') format('woff2');
+  size-adjust: 95.7%;
+  ascent-override: 97.18%;
+  descent-override: 35.01%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Inter';
   font-style: italic;
-  font-named-instance: 'Italic';
+  font-weight: 100 900;
+  font-display: swap;
   src: url('/fonts/Inter-italic.var.woff2') format('woff2');
+  size-adjust: 94%;
+  ascent-override: 98.09%;
+  descent-override: 29.68%;
+  line-gap-override: 0%;
 }

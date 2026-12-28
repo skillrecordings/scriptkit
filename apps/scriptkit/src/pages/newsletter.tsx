@@ -7,7 +7,7 @@ export default function Confirm() {
     <Layout
       withFooter={false}
       meta={{title: 'Subscribe to Script Kit'}}
-      className="flex items-center justify-center min-h-screen"
+      className="flex items-center justify-center min-h-screen [&>nav]:w-full"
     >
       <main className="flex flex-col items-center justify-center max-w-screen-sm pb-24">
         <Favicon />
